@@ -40,8 +40,9 @@ function checkWinner() {
 function resetGame() {
   gameBoard = ['', '', '', '', '', '', '', '', ''];
   cells.forEach(cell => cell.textContent = '');
-  currentPlayer = 'V';
+  currentPlayer = 'X';
 }
 
 cells.forEach(cell => cell.addEventListener('click', handleClick));
 resetButton.addEventListener('click', resetGame);
+
